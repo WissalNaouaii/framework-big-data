@@ -1,0 +1,38 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data (too big for Git)
+data/
+*.csv
+*.parquet
+*.json.gz
+!data/.gitkeep
+
+# Hadoop / Spark runtime
+hadoop-data/
+spark-warehouse/
+derby.log
+metastore_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Secrets
+.env
+*.pem
+*.key
