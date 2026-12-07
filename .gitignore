@@ -43,3 +43,6 @@ docs/.build-*.html
 # Small result files that ARE part of the deliverables
 !ml/predictions.csv
 !streaming/results/*.csv
+
+# Submission package (built locally, not versioned)
+*.zip
