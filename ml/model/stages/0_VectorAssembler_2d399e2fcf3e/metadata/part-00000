@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1796604977200,"sparkVersion":"3.2.1","uid":"VectorAssembler_2d399e2fcf3e","paramMap":{"outputCol":"features","inputCols":["pickup_hour","pickup_dayofweek","trip_distance","passenger_count","PULocationID"]},"defaultParamMap":{"outputCol":"VectorAssembler_2d399e2fcf3e__output","handleInvalid":"error"}}

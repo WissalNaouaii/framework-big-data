@@ -1,0 +1,43 @@
+{
+  "rows_used": 826714,
+  "train_rows": 661380,
+  "test_rows": 165334,
+  "sample_fraction": 0.3,
+  "features": [
+    "pickup_hour",
+    "pickup_dayofweek",
+    "trip_distance",
+    "passenger_count",
+    "PULocationID"
+  ],
+  "models": {
+    "LinearRegression": {
+      "rmse": 5.2642,
+      "mae": 2.6558,
+      "r2": 0.9015,
+      "train_seconds": 6.7
+    },
+    "RandomForest": {
+      "rmse": 5.1568,
+      "mae": 2.3907,
+      "r2": 0.9055,
+      "train_seconds": 42.5
+    }
+  },
+  "best_model": "RandomForest",
+  "linear_coefficients": {
+    "pickup_hour": -0.0059,
+    "pickup_dayofweek": 0.088,
+    "trip_distance": 3.6381,
+    "passenger_count": 0.1376,
+    "PULocationID": -0.0004
+  },
+  "linear_intercept": 6.0477,
+  "rf_feature_importances": {
+    "pickup_hour": 0.0046,
+    "pickup_dayofweek": 0.0017,
+    "trip_distance": 0.7899,
+    "passenger_count": 0.0029,
+    "PULocationID": 0.2009
+  }
+}
