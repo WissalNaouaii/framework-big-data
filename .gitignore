@@ -39,3 +39,7 @@ logs/
 
 # PDF build temp files
 docs/.build-*.html
+
+# Small result files that ARE part of the deliverables
+!ml/predictions.csv
+!streaming/results/*.csv

@@ -1,0 +1,73 @@
+Streaming query started - reading host.docker.internal:9999, window = 30 seconds
+=== Window 01:47:30 -> 01:48:00 ===
+  trips: 57   trips/minute: 114   average fare: $20.98
+  top 3 zones:
+    1. Midtown Center                     7 trips   avg $11.77
+    2. Upper East Side South              7 trips   avg $11.42
+    3. Upper East Side North              6 trips   avg $13.36
+=== Window 01:48:00 -> 01:48:30 ===
+  trips: 110   trips/minute: 220   average fare: $21.51
+  top 3 zones:
+    1. JFK Airport                       13 trips   avg $60.37
+    2. Penn Station/Madison Sq West      13 trips   avg $11.92
+    3. Upper East Side South             10 trips   avg $13.82
+=== Window 01:48:30 -> 01:49:00 ===
+  trips: 127   trips/minute: 254   average fare: $18.97
+  top 3 zones:
+    1. Midtown East                      16 trips   avg $15.36
+    2. Midtown Center                    14 trips   avg $16.85
+    3. Upper East Side North             13 trips   avg $14.70
+=== Window 01:49:00 -> 01:49:30 ===
+  trips: 121   trips/minute: 242   average fare: $19.26
+  top 3 zones:
+    1. Midtown East                      15 trips   avg $14.80
+    2. Midtown Center                    10 trips   avg $15.82
+    3. Upper East Side South              9 trips   avg $13.37
+=== Window 01:49:30 -> 01:50:00 ===
+  trips: 133   trips/minute: 266   average fare: $19.31
+  top 3 zones:
+    1. Midtown East                      12 trips   avg $14.28
+    2. JFK Airport                       11 trips   avg $50.31
+    3. Midtown Center                    11 trips   avg $17.36
+=== Window 01:50:00 -> 01:50:30 ===
+  trips: 104   trips/minute: 208   average fare: $18.98
+  top 3 zones:
+    1. Upper East Side South             17 trips   avg $13.45
+    2. East Chelsea                       9 trips   avg $17.77
+    3. Midtown Center                     8 trips   avg $14.77
+=== Window 01:50:30 -> 01:51:00 ===
+  trips: 120   trips/minute: 240   average fare: $22.02
+  top 3 zones:
+    1. JFK Airport                       13 trips   avg $71.16
+    2. Upper East Side South             12 trips   avg $13.26
+    3. East Chelsea                       8 trips   avg $18.70
+=== Window 01:51:00 -> 01:51:30 ===
+  trips: 115   trips/minute: 230   average fare: $20.54
+  top 3 zones:
+    1. JFK Airport                       14 trips   avg $60.28
+    2. Lenox Hill East                   10 trips   avg $14.88
+    3. Union Sq                          10 trips   avg $11.95
+=== Window 01:51:30 -> 01:52:00 ===
+  trips: 129   trips/minute: 258   average fare: $19.69
+  top 3 zones:
+    1. JFK Airport                       11 trips   avg $65.45
+    2. Penn Station/Madison Sq West      11 trips   avg $16.42
+    3. Upper East Side South             11 trips   avg $11.77
+=== Window 01:52:00 -> 01:52:30 ===
+  trips: 135   trips/minute: 270   average fare: $18.99
+  top 3 zones:
+    1. Lincoln Square East               12 trips   avg $16.74
+    2. Midtown Center                    12 trips   avg $15.67
+    3. Midtown East                      10 trips   avg $14.95
+=== Window 01:52:30 -> 01:53:00 ===
+  trips: 111   trips/minute: 222   average fare: $17.96
+  top 3 zones:
+    1. Midtown East                      12 trips   avg $16.44
+    2. Upper East Side South             12 trips   avg $13.83
+    3. Upper East Side North             10 trips   avg $12.56
+=== Window 01:53:00 -> 01:53:30 ===
+  trips: 127   trips/minute: 254   average fare: $19.97
+  top 3 zones:
+    1. JFK Airport                       12 trips   avg $54.78
+    2. Upper East Side South             12 trips   avg $16.09
+    3. Times Sq/Theatre District         11 trips   avg $17.79
