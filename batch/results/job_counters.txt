@@ -1,0 +1,76 @@
+﻿2026-12-07 00:37:57,556 INFO mapreduce.Job: Running job: job_1796600130717_0001
+2026-12-07 00:38:09,770 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-07 00:38:27,063 INFO mapreduce.Job:  map 33% reduce 0%
+2026-12-07 00:38:42,239 INFO mapreduce.Job:  map 67% reduce 0%
+2026-12-07 00:38:49,305 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-07 00:38:52,332 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-07 00:38:53,365 INFO mapreduce.Job: Job job_1796600130717_0001 completed successfully
+		FILE: Number of bytes read=786
+		FILE: Number of bytes written=932761
+		HDFS: Number of bytes read=302281778
+		HDFS: Number of bytes written=232
+		HDFS: Number of bytes read erasure-coded=0
+		Launched map tasks=3
+		Launched reduce tasks=1
+		Rack-local map tasks=3
+		Map input records=2964607
+		Map output records=2964606
+		Combine input records=2964606
+		Combine output records=72
+		Reduce shuffle bytes=798
+		Reduce input records=72
+		Reduce output records=24
+		Bytes Read=302281484
+		Bytes Written=232
+>>> trips_per_hour finished in 61 s -> /batch/results/trips_per_hour.tsv (24 lines)
+2026-12-07 00:39:02,056 INFO mapreduce.Job: Running job: job_1796600130717_0002
+2026-12-07 00:39:08,325 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-07 00:39:21,520 INFO mapreduce.Job:  map 33% reduce 0%
+2026-12-07 00:39:39,756 INFO mapreduce.Job:  map 56% reduce 0%
+2026-12-07 00:39:40,769 INFO mapreduce.Job:  map 67% reduce 0%
+2026-12-07 00:39:51,937 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-07 00:40:00,062 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-07 00:40:00,079 INFO mapreduce.Job: Job job_1796600130717_0002 completed successfully
+		FILE: Number of bytes read=275
+		FILE: Number of bytes written=932963
+		HDFS: Number of bytes read=302281778
+		HDFS: Number of bytes written=189
+		HDFS: Number of bytes read erasure-coded=0
+		Launched map tasks=3
+		Launched reduce tasks=1
+		Rack-local map tasks=3
+		Map input records=2964607
+		Map output records=2926266
+		Combine input records=2926266
+		Combine output records=13
+		Reduce shuffle bytes=287
+		Reduce input records=13
+		Reduce output records=5
+		Bytes Read=302281484
+		Bytes Written=189
+>>> avg_fare_by_payment finished in 62 s -> /batch/results/avg_fare_by_payment.tsv (5 lines)
+2026-12-07 00:40:13,269 INFO mapreduce.Job: Running job: job_1796600130717_0003
+2026-12-07 00:40:21,137 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-07 00:40:36,313 INFO mapreduce.Job:  map 33% reduce 0%
+2026-12-07 00:40:50,486 INFO mapreduce.Job:  map 67% reduce 0%
+2026-12-07 00:40:56,540 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-07 00:41:00,574 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-07 00:41:01,590 INFO mapreduce.Job: Job job_1796600130717_0003 completed successfully
+		FILE: Number of bytes read=13069
+		FILE: Number of bytes written=959583
+		HDFS: Number of bytes read=302281778
+		HDFS: Number of bytes written=12331
+		HDFS: Number of bytes read erasure-coded=0
+		Launched map tasks=3
+		Launched reduce tasks=1
+		Rack-local map tasks=3
+		Map input records=2964607
+		Map output records=2926266
+		Combine input records=2926266
+		Combine output records=747
+		Reduce shuffle bytes=13081
+		Reduce input records=747
+		Reduce output records=260
+		Bytes Read=302281484
+		Bytes Written=12331
+>>> revenue_by_zone finished in 56 s -> /batch/results/revenue_by_zone.tsv (260 lines)

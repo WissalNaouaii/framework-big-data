@@ -12,6 +12,7 @@ Usage (from the repository root, inside the .venv):
 """
 
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -83,8 +84,25 @@ def find_browser() -> str:
     sys.exit("No Edge/Chrome found to print the PDF.")
 
 
+INCLUDE_RE = re.compile(r"^<!--\s*include:\s*(\S+)\s+(\w+)\s*-->\s*$", re.MULTILINE)
+
+
+def expand_includes(md_text: str, base: Path) -> str:
+    """Replace '<!-- include: ../batch/x/mapper.py python -->' by the file
+    content in a fenced code block, so the report always shows the real code."""
+    def repl(m):
+        path = (base / m.group(1)).resolve()
+        code = path.read_text(encoding="utf-8").rstrip()
+        if m.group(2) == "raw":
+            # Markdown inserted as-is: drop its title, demote headings one level
+            lines = [l for l in code.splitlines() if not l.startswith("# ")]
+            return "\n".join("#" + l if l.startswith("#") else l for l in lines)
+        return f"```{m.group(2)}\n{code}\n```"
+    return INCLUDE_RE.sub(repl, md_text)
+
+
 def build(md_path: Path) -> Path:
-    md_text = md_path.read_text(encoding="utf-8")
+    md_text = expand_includes(md_path.read_text(encoding="utf-8"), md_path.parent)
 
     # [TOC] in the markdown is replaced by a generated table of contents.
     html_body = markdown.markdown(
