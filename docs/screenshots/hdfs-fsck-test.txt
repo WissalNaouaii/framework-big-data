@@ -1,0 +1,41 @@
+﻿FSCK started by root (auth:SIMPLE) from /172.18.0.2 for path /test/test.txt at Mon Dec 07 00:27:26 UTC 2026
+/test/test.txt 35 bytes, replicated: replication=2, 1 block(s):  OK
+0. BP-88056740-172.18.0.2-1796600116398:blk_1073741830_1006 len=35 Live_repl=2  [DatanodeInfoWithStorage[172.18.0.3:9866,DS-9e9d2795-f8df-426a-9a9c-c2a739cdafa2,DISK], DatanodeInfoWithStorage[172.18.0.4:9866,DS-3c7b0f12-655d-42c4-85f6-03033c050ef9,DISK]]
+
+
+Status: HEALTHY
+ Number of data-nodes:	2
+ Number of racks:		1
+ Total dirs:			0
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	35 B
+ Total files:	1
+ Total blocks (validated):	1 (avg. block size 35 B)
+ Minimally replicated blocks:	1 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	2
+ Average block replication:	2.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+FSCK ended at Mon Dec 07 00:27:26 UTC 2026 in 11 milliseconds
+
+
+The filesystem under path '/test/test.txt' is HEALTHY

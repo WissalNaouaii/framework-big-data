@@ -36,3 +36,6 @@ logs/
 .env
 *.pem
 *.key
+
+# PDF build temp files
+docs/.build-*.html

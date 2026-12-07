@@ -1,0 +1,8 @@
+﻿NAME              IMAGE                                                    STATUS                    PORTS
+datanode1         bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8          Up 52 minutes (healthy)   9864/tcp
+datanode2         bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8          Up 52 minutes (healthy)   9864/tcp
+historyserver     bde2020/hadoop-historyserver:2.0.0-hadoop3.2.1-java8     Up 51 minutes (healthy)   0.0.0.0:8188->8188/tcp, [::]:8188->8188/tcp
+namenode          bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8          Up 52 minutes (healthy)   0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp, 0.0.0.0:9870->9870/tcp, [::]:9870->9870/tcp
+nodemanager1      bde2020/hadoop-nodemanager:2.0.0-hadoop3.2.1-java8       Up 51 minutes (healthy)   8042/tcp
+nodemanager2      bde2020/hadoop-nodemanager:2.0.0-hadoop3.2.1-java8       Up 51 minutes (healthy)   8042/tcp
+resourcemanager   bde2020/hadoop-resourcemanager:2.0.0-hadoop3.2.1-java8   Up 52 minutes (healthy)   0.0.0.0:8088->8088/tcp, [::]:8088->8088/tcp
