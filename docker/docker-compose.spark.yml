@@ -1,0 +1,62 @@
+# docker-compose.spark.yml - Spark standalone cluster added to the Hadoop cluster.
+#
+# Used together with the main file, from the repo root:
+#   docker compose -f docker/docker-compose.yml -f docker/docker-compose.spark.yml up -d --build
+#
+# Spark joins the same network (hadoop-net), so it reads/writes HDFS at
+# hdfs://namenode:9000 exactly like the MapReduce jobs.
+#
+# Why a Spark standalone cluster and not "Spark on YARN": PySpark 3.2 needs
+# Python >= 3.6 on every node running Python workers, but the Hadoop
+# NodeManager images (Debian 9) only offer Python 3.5. The Spark images
+# ship Python 3.7, so the Python workers run in the Spark containers while
+# the data stays in HDFS.
+
+services:
+  spark-master:
+    build:
+      context: ./spark
+      args:
+        BASE: bde2020/spark-master:3.2.1-hadoop3.2
+    image: framework-big-data/spark-master:3.2.1-hadoop3.2
+    container_name: spark-master
+    hostname: spark-master
+    restart: unless-stopped
+    ports:
+      - "8080:8080"   # Spark master Web UI
+      - "7077:7077"   # Spark master RPC (spark://spark-master:7077)
+      - "4040:4040"   # UI of the running application (driver)
+    environment:
+      - INIT_DAEMON_STEP=setup_spark
+      - PYSPARK_PYTHON=python3
+    volumes:
+      # Project code mounted in the container: results written by the jobs
+      # (ml/predictions.csv, streaming/results/...) appear directly on Windows.
+      - ../streaming:/opt/project/streaming
+      - ../ml:/opt/project/ml
+    networks:
+      - hadoop-net
+
+  spark-worker:
+    build:
+      context: ./spark
+      args:
+        BASE: bde2020/spark-worker:3.2.1-hadoop3.2
+    image: framework-big-data/spark-worker:3.2.1-hadoop3.2
+    container_name: spark-worker
+    hostname: spark-worker
+    restart: unless-stopped
+    depends_on:
+      - spark-master
+    ports:
+      - "8081:8081"   # Spark worker Web UI
+    environment:
+      - SPARK_MASTER=spark://spark-master:7077
+      - SPARK_WORKER_CORES=2
+      - SPARK_WORKER_MEMORY=1536m
+      - PYSPARK_PYTHON=python3
+    volumes:
+      - ../streaming:/opt/project/streaming
+      - ../ml:/opt/project/ml
+    networks:
+      - hadoop-net
